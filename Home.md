@@ -4,7 +4,7 @@ SAM_Revit is part of OpenSource SAM plugin.
 
 # How to use it
 Our connection with Revit starts on version 2020.2
-You can only use Dynamo Revit and Grasshopper on Rhino7Inside. 
+You can only use Dynamo Revit and Grasshopper on Rhino7Inside currently version 7.0.20314.3001, 09/11/2020. 
 
 We support now push and pull SAM object from and to Revit. 
 
