@@ -9,3 +9,8 @@ You can only use Dynamo Revit and Grasshopper on Rhino7Inside currently version 
 We support now push and pull SAM object from and to Revit. 
 
 [Example WIP Video](https://www.youtube.com/watch?v=2gxGOMbanvw)
+
+## Issue
+
+Currently it could happened when I set up model with shared coordinate that elements are imported in wrong place
+at current stage try to Link architect model using Internal Origin to Internal Origin.
