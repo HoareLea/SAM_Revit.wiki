@@ -8,7 +8,8 @@ You can only use Dynamo Revit and Grasshopper on Rhino7Inside currently version 
 
 We support now push and pull SAM object from and to Revit. 
 
-[Example WIP Video](https://www.youtube.com/watch?v=2gxGOMbanvw)
+[Example WIP Video](https://www.youtube.com/watch?v=2gxGOMbanvw)  
+[Example WIP Video 1](https://youtu.be/crGGQk_-dtA)
 
 ## Issue and requirement
 
