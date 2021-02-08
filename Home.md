@@ -22,3 +22,5 @@ at current stage try to Link architect model using Internal Origin to Internal O
 3. Make sure you close first GH, Rhino and then Revit otherwise it can crush Revit. 
 
 4. Please use [SAM template](https://github.com/HoareLea/SAM_samples/tree/master/Revit) as your Revit template. 
+
+5. Before you push SAM to Revit, run component **SAMAnalytical.RevitCheck** to see if there is any warning, error that could cause problem during push to Revit.
