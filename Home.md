@@ -10,7 +10,9 @@ We support now push and pull SAM object from and to Revit.
 
 [Example WIP Video](https://www.youtube.com/watch?v=2gxGOMbanvw)
 
-## Issue
+## Issue and requirement
 
-Currently it could happened when I set up model with shared coordinate that elements are imported in wrong place
+1. Currently it could happened when I set up model with shared coordinate that elements are imported in wrong place
 at current stage try to Link architect model using Internal Origin to Internal Origin.
+
+2. Due to units, please make sure you open model and set **Project units** -> **Length** to **Meter**
