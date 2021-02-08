@@ -12,7 +12,13 @@ We support now push and pull SAM object from and to Revit.
 
 ## Issue and requirement
 
+0. Currently support SI units. 
+
 1. Currently it could happened when I set up model with shared coordinate that elements are imported in wrong place
 at current stage try to Link architect model using Internal Origin to Internal Origin.
 
 2. Due to units, please make sure you open model and set **Project units** -> **Length** to **Meter**
+
+3. Make sure you close first GH, Rhino and then Revit otherwise it can crush Revit. 
+
+4. Please use [SAM template](https://github.com/HoareLea/SAM_samples/tree/master/Revit) as your Revit template. 
