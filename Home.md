@@ -1,27 +1,27 @@
 Welcome to the SAM_Revit wiki!
 
-SAM_Revit is part of OpenSource SAM plugin. 
+SAM_Revit is a part of the OpenSource SAM plugin. 
 
-# How to use it
-Our connection with Revit starts on version 2020.2
-You can only use Dynamo Revit and Grasshopper on Rhino7Inside currently version 7.0.20314.3001, 09/11/2020. 
+# How to use it:
+Our connection with Revit starts with the version 2020.2.
+You can currently use the Dynamo Revit and Grasshopper on Rhino7Inside, versions 7.0.20314.3001 and 09/11/2020. 
 
-We support now push and pull SAM object from and to Revit. 
+We now also support pushing and pulling SAM objects from and to Revit. 
 
 [Example WIP Video](https://www.youtube.com/watch?v=2gxGOMbanvw)  
 [Example WIP Video 1](https://youtu.be/crGGQk_-dtA)
 
-## Issue and requirement
+## Issues and requirements
 
-0. Currently support SI units. 
+0. Supports SI units. 
 
-1. Currently it could happened when I set up model with shared coordinate that elements are imported in wrong place
-at current stage try to Link architect model using Internal Origin to Internal Origin.
+1. When I was once setting up the model with shared coordinates, the elements were imported in the wrong places. This could happen again, therefore  please try to link the architect model using the Internal Origin to Internal Origin.
 
-2. Due to units, please make sure you open model and set **Project units** -> **Length** to **Meter**
+2. Due to the difference of units, please make sure that before starting, you first set the **Project units** -> to **Length** and **Meter**
 
-3. Make sure you close first GH, Rhino and then Revit otherwise it can crush Revit. 
+3. Also, make sure that you first close Grasshopper and Rhino before Revit, otherwise Revit could potentially crash.  
 
-4. Please use [SAM template](https://github.com/HoareLea/SAM_samples/tree/master/Revit) as your Revit template. 
+4. Please use this [SAM template](https://github.com/HoareLea/SAM_samples/tree/master/Revit) as your Revit template. 
 
-5. Before you push SAM to Revit, run component **SAMAnalytical.RevitCheck** to see if there is any warning, error that could cause problem during push to Revit.
+5. Before pushing from SAM to Revit, it may be better to first run the component **SAMAnalytical.RevitCheck**, to check if there are any warnings, or errors. This eliminates the risk of having any problems whilst pushing to Revit.
+
